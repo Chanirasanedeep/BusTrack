@@ -1,0 +1,25 @@
+body {
+  font-family: 'Arial', sans-serif;
+}
+
+table {
+  border-spacing: 0;
+}
+
+th, td {
+  padding: 8px;
+}
+
+input, select, button {
+  outline: none;
+}
+
+button:hover {
+  transition: background-color 0.3s;
+}
+
+.timeline-entry {
+  border-left: 4px solid #3B82F6;
+  padding-left: 16px;
+  margin-bottom: 16px;
+}
